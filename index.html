@@ -28,21 +28,9 @@
       </nav>
       <div class="nav-actions">
         <a class="btn btn-primary" href="#contact">Start a Project</a>
-        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
-          <svg class="theme-icon sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="12" cy="12" r="5"/>
-            <line x1="12" y1="1" x2="12" y2="3"/>
-            <line x1="12" y1="21" x2="12" y2="23"/>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
-            <line x1="1" y1="12" x2="3" y2="12"/>
-            <line x1="21" y1="12" x2="23" y2="12"/>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
-          </svg>
-          <svg class="theme-icon moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-          </svg>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" title="Toggle dark/light mode">
+          <svg class="theme-icon theme-icon-light" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="theme-icon theme-icon-dark" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
         <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">
           <span></span><span></span><span></span>
@@ -262,34 +250,122 @@
       </div>
     </section>
 
-    <section class="section" id="testimonials">
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">About Us</p>
+          <h2>Empowering businesses with SAP excellence since 2006.</h2>
+        </div>
+        <div class="about-content reveal">
+          <p class="about-intro">KNooviq Industries is a leading SAP consulting and solutions provider, established in 2006. With strong technical expertise and deep domain knowledge across Retail, Metals & Mining, Oil & Gas, Manufacturing, and more, we deliver quality services, on-time delivery, and turnkey business solutions.</p>
+          <p class="about-intro">We specialize in SAP S/4HANA migration, application management, integration services, and AI-enabled automation to help organizations streamline operations and achieve their strategic goals.</p>
+        </div>
+        
+        <div class="team-section">
+          <h3 class="team-heading">Meet Our Team</h3>
+          <div class="team-grid">
+            <div class="team-card reveal">
+              <div class="team-photo">
+                <img src="https://via.placeholder.com/200x200/3f6dff/ffffff?text=RK" alt="Rajat Kumar" />
+              </div>
+              <h4>Rajat Kumar</h4>
+              <p class="team-role">Chief Executive Officer</p>
+              <a href="https://linkedin.com/in/rajatkumar" target="_blank" rel="noopener" class="linkedin-link" aria-label="Rajat Kumar LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </a>
+            </div>
+            <div class="team-card reveal">
+              <div class="team-photo">
+                <img src="https://via.placeholder.com/200x200/2956eb/ffffff?text=AS" alt="Anjali Sharma" />
+              </div>
+              <h4>Anjali Sharma</h4>
+              <p class="team-role">Chief Technology Officer</p>
+              <a href="https://linkedin.com/in/anjalisharma" target="_blank" rel="noopener" class="linkedin-link" aria-label="Anjali Sharma LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </a>
+            </div>
+            <div class="team-card reveal">
+              <div class="team-photo">
+                <img src="https://via.placeholder.com/200x200/86b7ff/ffffff?text=VS" alt="Vikram Singh" />
+              </div>
+              <h4>Vikram Singh</h4>
+              <p class="team-role">SAP Practice Lead</p>
+              <a href="https://linkedin.com/in/vikramsingh" target="_blank" rel="noopener" class="linkedin-link" aria-label="Vikram Singh LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </a>
+            </div>
+            <div class="team-card reveal">
+              <div class="team-photo">
+                <img src="https://via.placeholder.com/200x200/1f4ce8/ffffff?text=PP" alt="Priya Patel" />
+              </div>
+              <h4>Priya Patel</h4>
+              <p class="team-role">Head of Delivery</p>
+              <a href="https://linkedin.com/in/priyapatel" target="_blank" rel="noopener" class="linkedin-link" aria-label="Priya Patel LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="testimonials">
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow">Testimonials</p>
-          <h2>Teams trust KNooviq for high-stakes delivery.</h2>
+          <h2>Trusted by leading enterprises.</h2>
         </div>
         <div class="carousel" data-carousel>
           <button class="carousel-btn" data-prev aria-label="Previous testimonial">←</button>
           <div class="carousel-track" data-track>
             <div class="carousel-card">
-              <p>“KNooviq elevated our digital platform with a sharp design system and reliable delivery.”</p>
-              <div>
-                <strong>Product Lead</strong>
-                <span>Financial Services</span>
+              <div class="client-logo">
+                <img src="https://knooviq.com/wp-content/uploads/2023/09/Berger-Paints-Logo-PNG_11zon-removebg-preview-1-300x107.png" alt="Berger Paints" />
+              </div>
+              <p>"KNooviq delivered exceptional SAP implementation support for our retail operations. Their expertise in S/4HANA migration helped us modernize our entire supply chain management system with zero downtime."</p>
+              <div class="testimonial-author">
+                <strong>Amit Desai</strong>
+                <span>IT Director, Berger Paints</span>
               </div>
             </div>
             <div class="carousel-card">
-              <p>“Their strategic approach helped us streamline workflows and improve performance.”</p>
-              <div>
-                <strong>Operations Director</strong>
-                <span>Healthcare</span>
+              <div class="client-logo">
+                <img src="https://knooviq.com/wp-content/uploads/2023/09/rp-tech-logo-300x131.png" alt="RP Tech" />
+              </div>
+              <p>"Outstanding SAP integration services and ongoing support. KNooviq's team understood our complex distribution requirements and delivered a solution that significantly improved our operational efficiency."</p>
+              <div class="testimonial-author">
+                <strong>Rajesh Kumar</strong>
+                <span>VP Operations, RP Tech</span>
               </div>
             </div>
             <div class="carousel-card">
-              <p>“An exceptional partner from discovery to launch. Clear communication and stunning UI.”</p>
-              <div>
-                <strong>Founder</strong>
-                <span>Retail Tech</span>
+              <div class="client-logo">
+                <img src="https://via.placeholder.com/280x100/8b0000/ffffff?text=RASHI+PERIPHERALS" alt="Rashi Peripherals" />
+              </div>
+              <p>"Rashi Peripherals partnered with KNooviq for our SAP application management needs. Their 24x7 support and proactive monitoring have been instrumental in maintaining our business continuity."</p>
+              <div class="testimonial-author">
+                <strong>Manish Shah</strong>
+                <span>CIO, Rashi Peripherals</span>
+              </div>
+            </div>
+            <div class="carousel-card">
+              <div class="client-logo">
+                <img src="https://via.placeholder.com/280x100/1e3a5f/87ceeb?text=Sanathan+Textiles" alt="Sanathan Textiles" />
+              </div>
+              <p>"KNooviq's deep SAP expertise and industry knowledge helped us transform our manufacturing processes. Their AI-enabled automation solutions have reduced manual efforts by 40%."</p>
+              <div class="testimonial-author">
+                <strong>Suresh Reddy</strong>
+                <span>General Manager, Sanathan Textiles</span>
+              </div>
+            </div>
+            <div class="carousel-card">
+              <div class="client-logo">
+                <img src="https://via.placeholder.com/280x100/b22222/ffffff?text=SOLAR" alt="Solar Industries" />
+              </div>
+              <p>"Working with KNooviq on our SAP S/4HANA transformation was a game-changer. Their structured approach, clear communication, and technical excellence delivered results beyond our expectations."</p>
+              <div class="testimonial-author">
+                <strong>Dinesh Patel</strong>
+                <span>Head of IT, Solar Industries</span>
               </div>
             </div>
           </div>
@@ -299,6 +375,8 @@
           <button class="carousel-dot active" data-dot="0" aria-label="Go to slide 1"></button>
           <button class="carousel-dot" data-dot="1" aria-label="Go to slide 2"></button>
           <button class="carousel-dot" data-dot="2" aria-label="Go to slide 3"></button>
+          <button class="carousel-dot" data-dot="3" aria-label="Go to slide 4"></button>
+          <button class="carousel-dot" data-dot="4" aria-label="Go to slide 5"></button>
         </div>
       </div>
     </section>
@@ -357,7 +435,6 @@
       </div>
       <div>
         <h4>Company</h4>
-        <a href="#about">About Us</a>
         <a href="#solutions">Solutions</a>
         <a href="#services">Services</a>
         <a href="#contact">Contact</a>

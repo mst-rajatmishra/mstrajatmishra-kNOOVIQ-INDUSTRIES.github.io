@@ -1,14 +1,13 @@
 const navToggle = document.getElementById("nav-toggle");
 const nav = document.getElementById("primary-nav");
 const themeToggle = document.getElementById("theme-toggle");
-const themeToggleText = document.querySelector(".toggle-text");
 const scrollProgressBar = document.getElementById("scroll-progress-bar");
 const scrollIndicator = document.getElementById("scroll-indicator");
 const orb = document.querySelector(".orb");
 const heroVisual = document.querySelector(".hero-visual");
 const backToTop = document.getElementById("back-to-top");
 const navLinks = document.querySelectorAll('.nav a[href^="#"]');
-const sectionIds = ["solutions", "services", "insights", "testimonials", "contact"];
+const sectionIds = ["solutions", "services", "insights", "about", "testimonials", "contact"];
 const motionReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 if (navToggle) {
@@ -112,18 +111,8 @@ dots.forEach((dot) => {
 });
 
 if (themeToggle) {
-  const updateThemeText = () => {
-    if (!themeToggleText) return;
-    themeToggleText.textContent = document.body.classList.contains("light")
-      ? "Light"
-      : "Dark";
-  };
-
-  updateThemeText();
-
   themeToggle.addEventListener("click", () => {
-    document.body.classList.toggle("light");
-    updateThemeText();
+    document.body.classList.toggle("dark");
   });
 }
 
